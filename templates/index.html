@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infrastructure Monitor</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div>
+            <h1>Infrastructure Monitor</h1>
+            <p>Real-time Linux server monitoring</p>
+        </div>
+        <span class="status">● SYSTEM ONLINE</span>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <h3>CPU Usage</h3>
+            <div class="value" id="cpu">--%</div>
+            <div class="bar"><div id="cpu-bar"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>Memory Usage</h3>
+            <div class="value" id="memory">--%</div>
+            <div class="bar"><div id="memory-bar"></div></div>
+            <p id="memory-details">-- / -- GB</p>
+        </div>
+
+        <div class="card">
+            <h3>Disk Usage</h3>
+            <div class="value" id="disk">--%</div>
+            <div class="bar"><div id="disk-bar"></div></div>
+        </div>
+
+	
+	<div class="card">
+	    <h3>Network Received</h3>
+	    <div class="value" id="received">--</div>
+	    <p>Total received</p>
+	</div>
+
+	<div class="card">
+	    <h3>Upload Speed</h3>
+	    <div class="value" id="upload-speed">-- MB/s</div>
+	    <p>Live upload speed</p>
+	</div>
+
+	<div class="card">
+	    <h3>Download Speed</h3>
+	    <div class="value" id="download-speed">-- MB/s</div>
+	    <p>Live download speed</p>
+	</div>
+
+	<div class="card">
+	    <h3>Server Uptime</h3>
+	    <div class="value" id="uptime">--</div>
+	    <p>Since application started</p>
+	</div>
+
+
+
+    <section class="chart-card">
+        <h2>CPU Activity</h2>
+        <canvas id="cpuChart"></canvas>
+    </section>
+
+    <footer>
+        Last updated: <span id="timestamp">Waiting...</span>
+        <span>Auto refresh: 2 seconds</span>
+    </footer>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
+
